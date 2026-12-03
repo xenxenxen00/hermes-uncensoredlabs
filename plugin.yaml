@@ -1,0 +1,5 @@
+name: uncensoredlabs
+kind: model-provider
+version: 0.1.0
+description: UncensoredLabs - privacy-first OpenAI-compatible API for standard and abliterated frontier models
+author: UncensoredLabs
